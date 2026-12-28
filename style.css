@@ -212,7 +212,6 @@ nav>.nav-links {
   font-weight: 600;
   color: var(--ink);
   background: var(--white);
-  border: 1px solid rgba(31, 93, 56, 0.18);
   padding: 9px 18px;
   border-radius: 999px;
   transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
@@ -260,7 +259,6 @@ nav>.nav-links {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 14.5px;
   font-weight: 600;
-  border: 1px solid transparent;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
@@ -276,7 +274,6 @@ nav>.nav-links {
 .btn.secondary {
   background: var(--glass-strong);
   color: var(--ink);
-  border-color: var(--glass-border);
 }
 
 .btn.secondary:hover {
@@ -420,7 +417,6 @@ section {
   grid-template-columns: 1fr 1.1fr;
   gap: 48px;
   align-items: center;
-  border: 1px solid var(--glass-border);
   box-shadow: var(--shadow-soft);
 }
 
