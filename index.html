@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESE Club — Environmental Science &amp; Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="home">
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+      <span>ENVIRONMENTAL SCIENCE &amp; ENGINEERING</span>
+    </div>
+  </div>
+
+  <nav>
+    <a href="index.html" class="logo"><span class="logo-mark"></span> ESE Club</a>
+    <div class="nav-links">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="projects.html" data-page="projects">Projects</a>
+      <a href="blogs.html" data-page="blogs">Blogs</a>
+      <a href="team.html" data-page="team">Team</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-backdrop" aria-hidden="true">
+      <img src="group.jpg" alt="ESE Club members">
+    </div>
+
+    <div class="hero-copy">
+      <div class="section-label">Bergen County Academies</div>
+      <h1>Environmental Science &amp; Engineering Club</h1>
+      <p>Designing sustainable prototypes, running field studies, and building real-world ecological solutions in Hackensack, New Jersey.</p>
+      <div class="hero-actions">
+        <a href="projects.html" class="btn primary">Explore Projects →</a>
+        <a href="blogs.html" class="btn secondary">Read Blogs</a>
+      </div>
+    </div>
+
+    <div class="hero-tag">
+      
+      Wednesdays · Room 213
+    </div>
+  </section>
+
+  <div class="wave">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,32 C240,80 480,0 720,32 C960,64 1200,16 1440,48 L1440,80 L0,80 Z" fill="rgba(183,228,199,0.45)">
+      </path>
+    </svg>
+  </div>
+
+  <section id="contact-section">
+    <div class="contact">
+      <div>
+        <div class="section-label">Connect</div>
+        <h2>Get in Touch</h2>
+        <p>Have a project idea, want to collaborate, or thinking about joining our next meeting? Drop us a note.</p>
+        <div class="contact-list">
+          <div><b>Email —</b> <a href="mailto:anglia28@bergen.org">anglia28@bergen.org</a></div>
+          <div><b>Meetings —</b> Wednesdays, Room 213</div>
+          <div><b>Location —</b> Hackensack, NJ 07601</div>
+        </div>
+      </div>
+
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" placeholder="Your message..." required></textarea>
+        <div class="form-footer">
+          <button type="submit" class="btn primary" id="submit-btn">Send message</button>
+          <span id="form-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>2026 Environmental Science &amp; Engineering Club</footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
