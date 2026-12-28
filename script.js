@@ -43,7 +43,7 @@ const projects = [
       "Mesquite-Rowlett, TX (December 26, 2015): A rare EF4 tornado formed in the Dallas-Fort Worth metropolitan area in December, causing widespread damage to the West of Lake Ray Hubbard. While the tornado itself was very powerful, there were some inconsistencies with the structural integrities of the buildings. For one, the laminated-fiber sheathing was paired with brick-veneer walls, which even if it was influential in reducing damage for the weaker EF3 tornado in Virginia Beach, clearly could not support itself with a higher-end storm. The brick ties that connected these layers of brick-veneer were also not implemented properly, with a lot of uneven surfaces resulting in falling brick posing a notable risk to the people living in the area during the event. Furthermore, there were several other factors that contributed to structural failure with this tornado. For example, powder-actuated pins of several heights also created an uneven foundation that the house was nailed down to, which usually is unrecommended in favor of deformed steel anchor bolts. Lastly, it is seen that light-gauge metal connectors that are more flexible are able to withstand wind by positioning themselves in a perpendicular direction to the nail shank, not directly pulling out the nails in the roof-to-wall connections. One thing to note with this final point is that roofs are less damaging to the people living inside of the roofs’ houses as they are usually torn off from the pressure inside, and tend to not collapse within the house, although there have been cases where this internal failure occurs. Therefore, roofs are not as much of a worry compared to internal walls collapsing parallel to the direction of the winds in a tornado, which move from left to right.",
       "Moore, OK and the BuildBlock ICF Walls (May 20, 2013): On May 20, 2013, an infamous EF5 tornado tore through the town of Moore, Oklahoma. Most houses were not even partially spared, and none were spared completely, but the ones that did manage to remain standing in the tornado’s path for the most part were built with BuildBlock branded ICF Walls. ICF Walls are composed of insulated concrete blocks that are stacked to create the exterior of a strong building, forming Expanded Polystyrene. These buildings have a steel rebar frame as well, which acts as the additional layer that brick-veneer buildings utilize to absorb heavy winds from a tornado. Due to the support that the steel frame brings to the already resistant insulated concrete, the Moore tornado was an example where an ICF wall was put to use, as a home on 149th Street in downtown Moore had its roof torn off, but its ICF safe rooms remained untouched. There was also another case where an ICF wall was utilized in the nearby town of Newcastle, where a man named Kenny who lived in the house did survive due to the interior remaining intact even when a Toyota Tundra was directly slammed against the house. The walls did not collapse on him, but even with this relief, the roof that was specifically attached to the ICF blocks managed to be torn off by the tornado, owing to the extreme winds of the EF5 tornado. While these stories prove that ICF structures are not invincible, they are protective towards those stationed in the interior of their house, meaning that they could reduce costs of housebuilding by not requiring a basement or storm shelter to exist in some houses with these building standards. However, the important thing to note is that they should not be considered a replacement for already existing basements.",
       "MY PLAN: Using these examples, I have come to the realization that my project will analyze both the structural impacts of brick-veneer houses compared to houses with ICF safe rooms. Of course, both of these materials on a large scale will be impossible to buy with a cheap price. However, my plan is to buy brick-veneer samples, in this case thin, partially fake brick samples that can be used for decoration"
-      
+
     ]
   },
   {
@@ -96,7 +96,7 @@ const blogs = [
 
     ]
   },
-  
+
 ];
 
 const team = [
@@ -104,7 +104,7 @@ const team = [
   { name: "Yi-An Jin", role: "President", photo: "yian.png", bio: "Yi-An manages outreach communications, finding opportunities to collaborate with local green organizations such as Sierra Club and Tenafly Nature Center." },
   { name: "Caleb Whang", role: "Vice President", photo: "caleb.png", bio: "Caleb manages outreach communications, organizing fun community events for club members to participate in and club fundraisers for project materials." },
   { name: "Ryan Yu", role: "Secretary", photo: "ryan.png", bio: "Ryan records all meetings, logging work done each week and objectives for each month." },
-  { name: "Sangjin Jung", role: "Communications", photo: "team-placeholder.svg", bio: "Sangjin manages communications between groups, making sure materials are ordered and needs are communicated." },
+  { name: "Sangjin Jung", role: "Communications", photo: "sangjin.png", bio: "Sangjin manages communications between groups, making sure materials are ordered and needs are communicated." },
 ];
 
 /* ===================== NAV ACTIVE STATE ===================== */
@@ -127,7 +127,7 @@ function renderProjects() {
         <div class="project-tag">${p.tag}</div>
         <h3>${p.title}</h3>
         <p>${p.short}</p>
-        <span class="read-link">Read the full story <span class="arrow">→</span></span>
+        <span class="read-link">OPEN <span class="arrow">→</span></span>
       </div>
     </a>
   `).join('');
